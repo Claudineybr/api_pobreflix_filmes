@@ -27718,6 +27718,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/mVgPlKHUxXJhD9H0cCMzwJO4Ssv.jpg",
     "tmdb_id": 299054
   },
+  "os_meteoritos": {
+    "fonte": "tmdb",
+    "nome": "Os Meteoritos",
+    "poster": "https://image.tmdb.org/t/p/w500/lsLV8Q7Cu0dNgcJBJ72V2fQXA89.jpg",
+    "tmdb_id": 546549
+  },
   "os_miseraveis": {
     "det_v": 2,
     "fonte": "tmdb",
