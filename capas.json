@@ -918,6 +918,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/cDxD2XrDmoFBtNiq69ko12O5Z98.jpg",
     "tmdb_id": 617921
   },
+  "a_ascensao_da_rainha_guerreira_2019_2": {
+    "fonte": "tmdb",
+    "nome": "A Ascensão da Rainha Guerreira (2019)",
+    "poster": "https://image.tmdb.org/t/p/w500/cDxD2XrDmoFBtNiq69ko12O5Z98.jpg",
+    "tmdb_id": 617921
+  },
   "a_ascensao_dos_mortos_2022": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -1231,6 +1237,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/qWUTDVedmpG4RTFZ8oTy5IyG1jh.jpg",
     "tmdb_id": 508763
   },
+  "a_caminho_de_casa_2019_2": {
+    "fonte": "tmdb",
+    "nome": "A Caminho de Casa (2019)",
+    "poster": "https://image.tmdb.org/t/p/w500/qWUTDVedmpG4RTFZ8oTy5IyG1jh.jpg",
+    "tmdb_id": 508763
+  },
   "a_camisinha_assassina_1996": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -1418,6 +1430,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/eqaSh2PjYcGpS6rybz6UjLNuvrg.jpg",
     "tmdb_id": 762430
   },
+  "a_chamada_2023_2": {
+    "fonte": "tmdb",
+    "nome": "A Chamada (2023)",
+    "poster": "https://image.tmdb.org/t/p/w500/eqaSh2PjYcGpS6rybz6UjLNuvrg.jpg",
+    "tmdb_id": 762430
+  },
   "a_chave_do_problema_2023": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -1525,7 +1543,7 @@
   "a_crepusculo_amanhecer_parte_1_2011_1_2": {
     "fonte": "nao_achou",
     "nome": "A Crepusculo Amanhecer Parte 1 2011 1 2",
-    "tentativas": 1,
+    "tentativas": 2,
     "v": 2
   },
   "a_crepusculo_amanhecer_parte_2_2012_1": {
@@ -1538,7 +1556,7 @@
   "a_crepusculo_amanhecer_parte_2_2012_2": {
     "fonte": "nao_achou",
     "nome": "A Crepúsculo: Amanhecer - Parte 2 2012 2",
-    "tentativas": 1,
+    "tentativas": 2,
     "v": 2
   },
   "a_crepusculo_eclipse_1": {
@@ -1660,6 +1678,12 @@
   },
   "a_entidade_2012": {
     "det_v": 2,
+    "fonte": "tmdb",
+    "nome": "A Entidade (2012)",
+    "poster": "https://image.tmdb.org/t/p/w500/9FPx4MdIPsmbkXM0W1f23u1aoIC.jpg",
+    "tmdb_id": 82507
+  },
+  "a_entidade_2012_2": {
     "fonte": "tmdb",
     "nome": "A Entidade (2012)",
     "poster": "https://image.tmdb.org/t/p/w500/9FPx4MdIPsmbkXM0W1f23u1aoIC.jpg",
@@ -3090,6 +3114,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/7b2oD1oxUxdDft486Q7oPNPzMlf.jpg",
     "tmdb_id": 109428
   },
+  "a_morte_do_demonio_2013_2": {
+    "fonte": "tmdb",
+    "nome": "A Morte do Demônio (2013)",
+    "poster": "https://image.tmdb.org/t/p/w500/7b2oD1oxUxdDft486Q7oPNPzMlf.jpg",
+    "tmdb_id": 109428
+  },
   "a_morte_do_demonio_a_ascensao": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -4109,6 +4139,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/5JQv2JqtN6dRs670yEn99FjNrKf.jpg",
     "tmdb_id": 754452
   },
+  "a_ultima_cacada_2022_2": {
+    "fonte": "tmdb",
+    "nome": "A Última Caçada (2022)",
+    "poster": "https://image.tmdb.org/t/p/w500/5JQv2JqtN6dRs670yEn99FjNrKf.jpg",
+    "tmdb_id": 754452
+  },
   "a_ultima_casa": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -4365,6 +4401,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/dZkwEdP3ILzIXkRBNFdbYPb6WFL.jpg",
     "tmdb_id": 298312
   },
+  "a_visita_2015_2": {
+    "fonte": "tmdb",
+    "nome": "A Visita (2015)",
+    "poster": "https://image.tmdb.org/t/p/w500/dZkwEdP3ILzIXkRBNFdbYPb6WFL.jpg",
+    "tmdb_id": 298312
+  },
   "a_viuva_das_sombras_2020": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -4399,6 +4441,12 @@
     "nome": "A Volta dos Mortos Vivos (1985)",
     "poster": "https://image.tmdb.org/t/p/w500/6DGsNitU2bO1n94GNwEeGX4PLMG.jpg",
     "tmdb_id": 10925
+  },
+  "a_voz_do_silencio_2016": {
+    "fonte": "tmdb",
+    "nome": "A Voz do Silêncio (2016)",
+    "poster": "https://image.tmdb.org/t/p/w500/haMUCn5bNgeKb2EkILvhYGoHXZX.jpg",
+    "tmdb_id": 378064
   },
   "abaixo_de_nos_2020": {
     "det_v": 2,
@@ -4810,6 +4858,12 @@
     "nome": "Além de um Olhar (2025)",
     "poster": "https://image.tmdb.org/t/p/w500/37UB5wTXUBzaIjm9wJdxfMSvEyL.jpg",
     "tmdb_id": 1385185
+  },
+  "alem_do_ceu_2020": {
+    "fonte": "tmdb",
+    "nome": "Além do Céu (2020)",
+    "poster": "https://image.tmdb.org/t/p/w500/rkqPaAJESYdQtCS9EjKkllLcYRJ.jpg",
+    "tmdb_id": 680041
   },
   "alem_do_dever_2026": {
     "det_v": 2,
@@ -6523,6 +6577,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/wpp5KIwjtrKoWj5H0TSsJdqsDx7.jpg",
     "tmdb_id": 609681
   },
+  "as_memorias_de_marnie_2014": {
+    "fonte": "tmdb",
+    "nome": "As Memorias De Marnie (2014)",
+    "poster": "https://image.tmdb.org/t/p/w500/q8dKK0OdBR91gEJWRdo9osvxvM6.jpg",
+    "tmdb_id": 242828
+  },
   "as_mil_palavras_2012": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -7058,6 +7118,12 @@
     "nome": "Através da Minha Janela: Além-mar (2023)",
     "poster": "https://image.tmdb.org/t/p/w500/252wEUZ6lr4a5sF7DUzRRH3iGEO.jpg",
     "tmdb_id": 988078
+  },
+  "attack_on_titan_o_ultimo_ataque_2024": {
+    "fonte": "tmdb",
+    "nome": "Attack on Titan: O ÚLTIMO ATAQUE (2024)",
+    "poster": "https://image.tmdb.org/t/p/w500/rSeFqgr6RibIxonuTHUeaj44shq.jpg",
+    "tmdb_id": 1333100
   },
   "avatar": {
     "det_v": 2,
@@ -8071,6 +8137,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/tHV8emL6vJ8Gs22BHkrN6B5zbwt.jpg",
     "tmdb_id": 805320
   },
+  "black_clover_a_espada_do_rei_mago_2023": {
+    "fonte": "tmdb",
+    "nome": "Black Clover: A Espada do Rei Mago (2023)",
+    "poster": "https://image.tmdb.org/t/p/w500/5KK0FJGdZI7jMhfwyJTg1LGR2z8.jpg",
+    "tmdb_id": 812225
+  },
   "black_ops_operacao_secreta_2019": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -8543,6 +8615,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/vfE6dI8ECv4mbctoHQF5vSpLZEX.jpg",
     "tmdb_id": 1628116
   },
+  "bubble_2022": {
+    "fonte": "tmdb",
+    "nome": "Bubble (2022)",
+    "poster": "https://image.tmdb.org/t/p/w500/65dad96VE8FJPEdrAkhdsuWMWH9.jpg",
+    "tmdb_id": 912598
+  },
   "buffalo_66_1998": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -8989,6 +9067,18 @@
     "poster": "https://image.tmdb.org/t/p/w500/5nbSgP8f5LMCI0PwVRRaHJaUmR3.jpg",
     "tmdb_id": 822119
   },
+  "capitao_america_admiravel_mundo_novo_2025_2": {
+    "fonte": "tmdb",
+    "nome": "Capitão América: Admirável Mundo Novo (2025)",
+    "poster": "https://image.tmdb.org/t/p/w500/5nbSgP8f5LMCI0PwVRRaHJaUmR3.jpg",
+    "tmdb_id": 822119
+  },
+  "capitao_america_admiravel_mundo_novo_2025_3": {
+    "fonte": "tmdb",
+    "nome": "Capitão América: Admirável Mundo Novo (2025)",
+    "poster": "https://image.tmdb.org/t/p/w500/5nbSgP8f5LMCI0PwVRRaHJaUmR3.jpg",
+    "tmdb_id": 822119
+  },
   "capitao_america_guerra_civil": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -9254,6 +9344,12 @@
     "nome": "Caso Eloá: Refém ao Vivo (2025)",
     "poster": "https://image.tmdb.org/t/p/w500/iiXW7L30x4U89VEyTRmxkIM0lrN.jpg",
     "tmdb_id": 1564346
+  },
+  "castelo_animado_2004": {
+    "fonte": "tmdb",
+    "nome": "Castelo Animado (2004)",
+    "poster": "https://image.tmdb.org/t/p/w500/1hTfaEWktMJPxCk5nZNtK7F86C9.jpg",
+    "tmdb_id": 4935
   },
   "castelo_do_medo_2010": {
     "det_v": 2,
@@ -9841,6 +9937,12 @@
   },
   "com_a_bola_toda_2004": {
     "det_v": 2,
+    "fonte": "tmdb",
+    "nome": "Com a Bola Toda (2004)",
+    "poster": "https://image.tmdb.org/t/p/w500/x5dkT5LwiBXJ100xV2nbjLRBWvp.jpg",
+    "tmdb_id": 9472
+  },
+  "com_a_bola_toda_2004_2": {
     "fonte": "tmdb",
     "nome": "Com a Bola Toda (2004)",
     "poster": "https://image.tmdb.org/t/p/w500/x5dkT5LwiBXJ100xV2nbjLRBWvp.jpg",
@@ -13256,6 +13358,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/mNu6QLUnKqPIjRA3pgEb5dkJye6.jpg",
     "tmdb_id": 2486
   },
+  "eragon_2006_2": {
+    "fonte": "tmdb",
+    "nome": "Eragon (2006)",
+    "poster": "https://image.tmdb.org/t/p/w500/mNu6QLUnKqPIjRA3pgEb5dkJye6.jpg",
+    "tmdb_id": 2486
+  },
   "erin_brockovich_uma_mulher_de_talento_2000": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -13628,6 +13736,12 @@
     "nome": "Eternidade (2025)",
     "poster": "https://image.tmdb.org/t/p/w500/ogU6WEsb6NexwUIPorHcSnkvISx.jpg",
     "tmdb_id": 1259102
+  },
+  "eterno_831_2022": {
+    "fonte": "tmdb",
+    "nome": "Eterno 831 (2022)",
+    "poster": "https://image.tmdb.org/t/p/w500/wgD7nySNJTTZSh9IMAhsSSwDNKz.jpg",
+    "tmdb_id": 857756
   },
   "eternos": {
     "det_v": 2,
@@ -16402,6 +16516,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/qZDafbofrZn46MmDwJS8fCSCe6l.jpg",
     "tmdb_id": 640146
   },
+  "homem_formiga_e_a_vespa_quantumania_2023_2": {
+    "fonte": "tmdb",
+    "nome": "Homem-Formiga e a Vespa: Quantumania (2023)",
+    "poster": "https://image.tmdb.org/t/p/w500/qZDafbofrZn46MmDwJS8fCSCe6l.jpg",
+    "tmdb_id": 640146
+  },
   "homens_de_coragem_2016": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -18954,6 +19074,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/uURBOrqLFyU8iKODcI3t2Xkbhqs.jpg",
     "tmdb_id": 1226578
   },
+  "look_back_2024": {
+    "fonte": "tmdb",
+    "nome": "Look Back (2024)",
+    "poster": "https://image.tmdb.org/t/p/w500/uawgC9JOtbBGXwWygb3lon8SaEL.jpg",
+    "tmdb_id": 1244492
+  },
   "looper_assassinos_do_futuro_2012": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -20844,6 +20970,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/i273qQubszItr11lQNMFWnYP4J1.jpg",
     "tmdb_id": 353081
   },
+  "missao_impossivel_efeito_fallout_2018_2": {
+    "fonte": "tmdb",
+    "nome": "Missão: Impossível - Efeito Fallout (2018)",
+    "poster": "https://image.tmdb.org/t/p/w500/mm1HUXwt1o2SnNmczIU2Outwscp.jpg",
+    "tmdb_id": 353081
+  },
   "missao_impossivel_nacao_secreta_2015": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -22033,6 +22165,12 @@
     "tentativas": 2,
     "v": 2
   },
+  "ni_no_kuni_2019": {
+    "fonte": "tmdb",
+    "nome": "Ni no Kuni (2019)",
+    "poster": "https://image.tmdb.org/t/p/w500/k3k0DNqis7s18vEOtSwagJIkDXP.jpg",
+    "tmdb_id": 594188
+  },
   "ninfomaniaca_volume_1": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -22976,6 +23114,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/3loaEocXUyMkNSseh9ej0blZs0d.jpg",
     "tmdb_id": 336000
   },
+  "o_castelo_no_ceu_1986": {
+    "fonte": "tmdb",
+    "nome": "O Castelo no Céu (1986)",
+    "poster": "https://image.tmdb.org/t/p/w500/9y7AZVM0YLIeNzNVCYyo0vcVxr.jpg",
+    "tmdb_id": 10515
+  },
   "o_cavaleiro_solitario_2013": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -23164,6 +23308,12 @@
     "nome": "O Contador 2 (2025)",
     "poster": "https://image.tmdb.org/t/p/w500/qVpB7Y2tX9pbMzQW016qSWQ7OD5.jpg",
     "tmdb_id": 870028
+  },
+  "o_conto_da_princesa_kaguya_2013": {
+    "fonte": "tmdb",
+    "nome": "O Conto Da Princesa Kaguya (2013)",
+    "poster": "https://image.tmdb.org/t/p/w500/cerV9QJhSdDlnUigrsKZQfOeTpA.jpg",
+    "tmdb_id": 149871
   },
   "o_convite_2015": {
     "det_v": 2,
@@ -28719,6 +28869,12 @@
   },
   "para_todos_os_garotos_que_ja_amei_2018": {
     "fonte": "tmdb",
+    "nome": "Para Todos os Garotos que Já Amei (2018)",
+    "poster": "https://image.tmdb.org/t/p/w500/clbkaZ7uy6mdBjrWWPBfnzF8sQP.jpg",
+    "tmdb_id": 466282
+  },
+  "para_todos_os_garotos_que_ja_amei_2018_2": {
+    "fonte": "tmdb",
     "nome": "Para Todos os Garotos Que Já Amei (2018)",
     "poster": "https://image.tmdb.org/t/p/w500/clbkaZ7uy6mdBjrWWPBfnzF8sQP.jpg",
     "tmdb_id": 466282
@@ -28932,6 +29088,12 @@
     "nome": "Pedro Coelho 2: O Fugitivo",
     "poster": "https://image.tmdb.org/t/p/w500/pxdSJCpqMOp3gakScrzHgGDEvVr.jpg",
     "tmdb_id": 522478
+  },
+  "pegando_uma_onda_com_voce_2019": {
+    "fonte": "tmdb",
+    "nome": "Pegando uma Onda com Você (2019)",
+    "poster": "https://image.tmdb.org/t/p/w500/wafhaWhK000xPK4N2xzjd08oBca.jpg",
+    "tmdb_id": 530079
   },
   "peixe_grande_e_suas_historias_maravilhosas": {
     "det_v": 2,
@@ -31923,6 +32085,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/qnMhu4QJBimrUTH3sY0Xc0xHQQ8.jpg",
     "tmdb_id": 248576
   },
+  "sangue_frio_2023": {
+    "fonte": "tmdb",
+    "nome": "Sangue frio (2023)",
+    "poster": "https://image.tmdb.org/t/p/w500/bwM2wYUoTSvCHKPLJESfHeknoWm.jpg",
+    "tmdb_id": 1032372
+  },
   "sangue_no_gelo_2013": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -31956,6 +32124,12 @@
     "nome": "Santos e Soldados: Missão Berlim (2012)",
     "poster": "https://image.tmdb.org/t/p/w500/qYHKMD7Q1lUtJc1QO6x8uByqVLX.jpg",
     "tmdb_id": 133558
+  },
+  "scarlet_2025": {
+    "fonte": "tmdb",
+    "nome": "Scarlet (2025)",
+    "poster": "https://image.tmdb.org/t/p/w500/tM5DjBcL6qbzxtZtwgyTqDyHTsX.jpg",
+    "tmdb_id": 1406657
   },
   "scooby_doo_2_monstros_a_solta": {
     "det_v": 2,
@@ -37791,6 +37965,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg",
     "tmdb_id": 1664682
   },
+  "suzume_2022": {
+    "fonte": "tmdb",
+    "nome": "Suzume (2022)",
+    "poster": "https://image.tmdb.org/t/p/w500/QcS3MhdUiOEUOjY451FOFInZXF.jpg",
+    "tmdb_id": 916224
+  },
   "sweeney_todd_o_barbeiro_demoniaco_da_rua_fleet_2007": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -38129,6 +38309,12 @@
     "nome": "Tempo de Recomeçar (2001)",
     "poster": "https://image.tmdb.org/t/p/w500/nBHQWcCdLiSASxQElCR4Sc461nj.jpg",
     "tmdb_id": 11457
+  },
+  "temporada_de_caca_2013": {
+    "fonte": "tmdb",
+    "nome": "Temporada de Caça (2013)",
+    "poster": "https://image.tmdb.org/t/p/w500/waF8ZVFXuKF0DsnD6BI1EsdFI0v.jpg",
+    "tmdb_id": 77663
   },
   "tenet_2020": {
     "det_v": 2,
@@ -39453,6 +39639,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/Xa1yPowcEEP1ec3zVRAFobRCiy.jpg",
     "tmdb_id": 10735
   },
+  "tumulo_dos_vagalumes_1988": {
+    "fonte": "tmdb",
+    "nome": "Túmulo Dos Vagalumes (1988)",
+    "poster": "https://image.tmdb.org/t/p/w500/bhPpSMKqabTXp4LuBRtK8Ndme3W.jpg",
+    "tmdb_id": 12477
+  },
   "turbo": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -39524,6 +39716,12 @@
   },
   "twisters_2024": {
     "det_v": 2,
+    "fonte": "tmdb",
+    "nome": "Twisters (2024)",
+    "poster": "https://image.tmdb.org/t/p/w500/oLOKgN4U6oJxLSGdIIURa6MaELT.jpg",
+    "tmdb_id": 718821
+  },
+  "twisters_2024_2": {
     "fonte": "tmdb",
     "nome": "Twisters (2024)",
     "poster": "https://image.tmdb.org/t/p/w500/oLOKgN4U6oJxLSGdIIURa6MaELT.jpg",
@@ -41574,6 +41772,18 @@
     "poster": "https://image.tmdb.org/t/p/w500/kGHyaJTZgCCTOIq4AuszntNP1lG.jpg",
     "tmdb_id": 10234
   },
+  "violet_evergarden_gaiden_eternidade_e_a_boneca_de_automemoria_2021": {
+    "fonte": "nao_achou",
+    "nome": "Violet Evergarden Gaiden – Eternidade e a Boneca de Automemória (2021)",
+    "tentativas": 1,
+    "v": 2
+  },
+  "violet_evergarden_memorias_2021": {
+    "fonte": "tmdb",
+    "nome": "Violet Evergarden: Memórias (2021)",
+    "poster": "https://image.tmdb.org/t/p/w500/t83ecMLg1MBxnFHVaXszBYfBP9U.jpg",
+    "tmdb_id": 1052946
+  },
   "violet_evergarden_o_filme_2020": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -42013,6 +42223,12 @@
     "poster": "https://image.tmdb.org/t/p/w500/cAGrjXVQoNyqHgxPoXr68JGqmp0.jpg",
     "tmdb_id": 127585
   },
+  "x_men_dias_de_um_futuro_esquecido_2014_2": {
+    "fonte": "tmdb",
+    "nome": "X-Men: Dias de um Futuro Esquecido (2014)",
+    "poster": "https://image.tmdb.org/t/p/w500/cAGrjXVQoNyqHgxPoXr68JGqmp0.jpg",
+    "tmdb_id": 127585
+  },
   "x_men_fenix_negra": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -42143,6 +42359,12 @@
     "nome": "Yesterday (2019)",
     "poster": "https://image.tmdb.org/t/p/w500/6hGo8YPZZTU0Dj5LrA9OhqpQBJj.jpg",
     "tmdb_id": 515195
+  },
+  "your_name_2016": {
+    "fonte": "tmdb",
+    "nome": "Your Name (2016)",
+    "poster": "https://image.tmdb.org/t/p/w500/bMOKAjTU1TNUjRSF7icldbii06u.jpg",
+    "tmdb_id": 372058
   },
   "z_a_cidade_perdida": {
     "det_v": 2,
