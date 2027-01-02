@@ -33066,6 +33066,17 @@
     },
     "tmdb_id": 1413
   },
+  "serie:anne_com_um_e": {
+    "fonte": "tmdb",
+    "nome": "Anne com um \"E\"",
+    "poster": "https://image.tmdb.org/t/p/w500/xWdSSB1La6FcXZUuuwvcqvB6Kdf.jpg",
+    "temporadas": {
+      "1": "https://image.tmdb.org/t/p/w500/2ZqeAvj4l3mZhit4DhT4pAJ0xfs.jpg",
+      "2": "https://image.tmdb.org/t/p/w500/xWdSSB1La6FcXZUuuwvcqvB6Kdf.jpg",
+      "3": "https://image.tmdb.org/t/p/w500/hSjv6QkGknuJrB8LTjYFv5SPjrr.jpg"
+    },
+    "tmdb_id": 70785
+  },
   "serie:apenas_um_show": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -34537,6 +34548,20 @@
     },
     "tmdb_id": 62643
   },
+  "serie:lost": {
+    "fonte": "tmdb",
+    "nome": "Lost",
+    "poster": "https://image.tmdb.org/t/p/w500/a8g8x4XDRZCP0vNL2BSBkCJghLj.jpg",
+    "temporadas": {
+      "1": "https://image.tmdb.org/t/p/w500/rz1PYRBELaU2UVF42yu355NvTuY.jpg",
+      "2": "https://image.tmdb.org/t/p/w500/Yw8sC7KG6RH3u3UuHDBiehTWJk.jpg",
+      "3": "https://image.tmdb.org/t/p/w500/tGX1r3Ia1uvw43VxLt12QysS5jp.jpg",
+      "4": "https://image.tmdb.org/t/p/w500/xlKnckR5LusKW5CoF6rPwzfni4a.jpg",
+      "5": "https://image.tmdb.org/t/p/w500/iErV1kvZWnFsSegofgG16TKucEo.jpg",
+      "6": "https://image.tmdb.org/t/p/w500/e12Kkm0MtjGxJfDfnXEMsIi8ykf.jpg"
+    },
+    "tmdb_id": 4607
+  },
   "serie:love_death_robots": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -34857,7 +34882,7 @@
   "serie:o_conta_da_aia": {
     "fonte": "nao_achou",
     "nome": "O Conta da Aia",
-    "tentativas": 1,
+    "tentativas": 2,
     "v": 2
   },
   "serie:o_corpo": {
@@ -35332,6 +35357,19 @@
     },
     "tmdb_id": 227371
   },
+  "serie:phineas_e_ferb": {
+    "fonte": "tmdb",
+    "nome": "Phineas e Ferb",
+    "poster": "https://image.tmdb.org/t/p/w500/cu2nJgERq8ZmRUlBFPsamdJb7rh.jpg",
+    "temporadas": {
+      "1": "https://image.tmdb.org/t/p/w500/bnUlKpeR1hrkCw1ZcG3jsJH41iK.jpg",
+      "2": "https://image.tmdb.org/t/p/w500/oq52NhsFBSNnSTzsvyoLXdQ8rVc.jpg",
+      "3": "https://image.tmdb.org/t/p/w500/8YYmHeKAkPH4tT5TfjkEydH5EdQ.jpg",
+      "4": "https://image.tmdb.org/t/p/w500/diPv7iGceMzpZ6NmkvDfZBjSWNs.jpg",
+      "5": "https://image.tmdb.org/t/p/w500/cu2nJgERq8ZmRUlBFPsamdJb7rh.jpg"
+    },
+    "tmdb_id": 1877
+  },
   "serie:planeta_dos_abutres": {
     "det_v": 2,
     "fonte": "tmdb",
@@ -35440,6 +35478,16 @@
       "1": "https://image.tmdb.org/t/p/w500/uGKTDr8ruc4IHGsEZ8wSQZpy2eN.jpg"
     },
     "tmdb_id": 247784
+  },
+  "serie:que_legal_scooby_doo": {
+    "fonte": "tmdb",
+    "nome": "Que Legal, Scooby-Doo!",
+    "poster": "https://image.tmdb.org/t/p/w500/f3BcfmJdmPWJ6PrdKIe9GosjAQ1.jpg",
+    "temporadas": {
+      "1": "https://image.tmdb.org/t/p/w500/hUlin2T1y148LrHg76aDkYjwidL.jpg",
+      "2": "https://image.tmdb.org/t/p/w500/ib8pB8MLCRe0qCDTjhw6boADaFK.jpg"
+    },
+    "tmdb_id": 64228
   },
   "serie:rainha_charlotte_uma_historia_bridgerton": {
     "det_v": 2,
@@ -36308,6 +36356,22 @@
       "1": "https://image.tmdb.org/t/p/w500/eVqBFACBpovk0sEtjx3HEb3jOYS.jpg"
     },
     "tmdb_id": 279013
+  },
+  "serie:tres_espias_demais": {
+    "fonte": "tmdb",
+    "nome": "Três Espiãs Demais!",
+    "poster": "https://image.tmdb.org/t/p/w500/5z5NiXdx7z30ZLzthaEyjY6asvF.jpg",
+    "temporadas": {
+      "1": "https://image.tmdb.org/t/p/w500/8noWQBro9t3npAMZ5ko5TD6HZPu.jpg",
+      "2": "https://image.tmdb.org/t/p/w500/gw4uA6it8ZoJg9fixeAsWAuLUeY.jpg",
+      "3": "https://image.tmdb.org/t/p/w500/cn5DSAVEiGRuXhqnafyfonS08N2.jpg",
+      "4": "https://image.tmdb.org/t/p/w500/unkosxQtyZ2JSWPuSiUmN9IFTqs.jpg",
+      "5": "https://image.tmdb.org/t/p/w500/kaE1lrd1431fTuGU79fM6XoceJ7.jpg",
+      "6": "https://image.tmdb.org/t/p/w500/CgdemR38eHYInLrpE5vpfAJ3qZ.jpg",
+      "7": "https://image.tmdb.org/t/p/w500/c88tAvWyhRd2OomJdfaKyPfj83U.jpg",
+      "8": "https://image.tmdb.org/t/p/w500/a4r7aLkvYFC7HogiqTkK9uSJFok.jpg"
+    },
+    "tmdb_id": 2808
   },
   "serie:true_detective": {
     "det_v": 2,
